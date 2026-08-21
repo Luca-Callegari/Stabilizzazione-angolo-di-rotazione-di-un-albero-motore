@@ -1,0 +1,1 @@
+# Stabilizzazione-angolo-di-rotazione-di-un-albero-motore
